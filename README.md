@@ -26,8 +26,7 @@ An AI-powered web app that lets you upload a PDF and ask questions about its con
 ```bash
 cd backend
 npm install
-echo "GEMINI_API_KEY=your_key_here" > .env
-echo "PORT=5000" >> .env
+cp .env.example .env   # then put your own Gemini API key in .env
 npm run dev
 ```
 
